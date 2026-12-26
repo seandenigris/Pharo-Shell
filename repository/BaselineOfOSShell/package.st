@@ -1,1 +1,1 @@
-Package { #name : #BaselineOfOSShell }
+Package { #name : 'BaselineOfOSShell' }
